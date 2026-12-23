@@ -39,7 +39,7 @@ def list_transactions(
     date_from: date | None = None,
     date_to: date | None = None,
     page: int = Query(1, ge=1),
-    page_size: int = Query(12, ge=1, le=100),
+    page_size: int = Query(12, ge=1, le=105),
 ):
     if date_from and date_to and date_from > date_to:
         raise HTTPException(422, "date_from must not be after date_to")
